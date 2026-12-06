@@ -57,17 +57,17 @@
 online-exam-system/
 ├── README.md
 ├── docs/
-│   ├── SRS.pdf                  سند نیازمندی‌های نرم‌افزار
-│   └── UML-and-Design.pdf       سند نمودارهای UML و مستندات طراحی
-├── diagrams/                    تصویر نمودارها
+│   ├── SRS.pdf                  
+│   └── UML-and-Design.pdf       
+├── diagrams/                    
 │   ├── UseCase.svg                 
 │   └── Class.html
 │   └── Activity.svg
 │   └── Architecture.svg
 │   └── ER_Diagram.html
 ├── database/
-│   └── online_exam_schema.sql   اسکریپت ساخت پایگاه داده
-└── ui-prototype/                تصویر صفحه‌های نمونه اولیه
+│   └── online_exam_schema.sql   
+└── ui-prototype/                
     └── Prototype.html
 ```
 
