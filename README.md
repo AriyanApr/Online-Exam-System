@@ -60,6 +60,11 @@ online-exam-system/
 │   ├── SRS.pdf                  سند نیازمندی‌های نرم‌افزار
 │   └── UML-and-Design.pdf       سند نمودارهای UML و مستندات طراحی
 ├── diagrams/                    تصویر نمودارها
+│   ├── UseCase.svg                 
+│   └── Class.html
+│   └── Activity.svg
+│   └── Architecture.svg
+│   └── ER_Diagram.html
 ├── database/
 │   └── online_exam_schema.sql   اسکریپت ساخت پایگاه داده
 └── ui-prototype/                تصویر صفحه‌های نمونه اولیه
