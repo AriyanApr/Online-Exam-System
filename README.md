@@ -68,6 +68,7 @@ online-exam-system/
 ├── database/
 │   └── online_exam_schema.sql   اسکریپت ساخت پایگاه داده
 └── ui-prototype/                تصویر صفحه‌های نمونه اولیه
+    └── Prototype.html
 ```
 
 ## مستندات
