@@ -58,7 +58,7 @@ online-exam-system/
 ├── README.md
 ├── docs/
 │   ├── SRS.pdf                  سند نیازمندی‌های نرم‌افزار
-│   └── UML-and-Design.pdf       نمودارهای UML و مستندات طراحی
+│   └── UML-and-Design.pdf       سند نمودارهای UML و مستندات طراحی
 ├── diagrams/                    تصویر نمودارها
 ├── database/
 │   └── online_exam_schema.sql   اسکریپت ساخت پایگاه داده
